@@ -98,7 +98,8 @@ h2 { font: 800 clamp(2rem, 4.5vw, 3rem)/1 var(--display); text-transform: upperc
 h2 small { display: block; font: 500 .75rem/1 var(--mono); letter-spacing: .14em; color: var(--neon); margin-bottom: .8rem; }
 
 /* watch */
-.watch { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.watch { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.yt iframe { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; display: block; border: 1px solid var(--line); border-radius: 10px; background: #000; box-shadow: 0 20px 60px rgba(0,0,0,.55); }
 .watch video { width: 100%; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 10px; background: #000; display: block;
   box-shadow: 0 20px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06); }
 .watch p { color: var(--mist); max-width: 32rem; }
@@ -150,7 +151,7 @@ h3.sub { font: 500 .8rem/1 var(--mono); letter-spacing: .14em; text-transform: u
 .tracks li::marker { font: 400 .8rem var(--mono); color: var(--mist); }
 
 /* follow */
-.follow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 46rem; }
+.follow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .follow a { display: flex; flex-direction: column; gap: .4rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--snow);
   background: rgba(255,255,255,.02); transition: border-color .15s ease, background .15s ease; }
 .follow a:hover { border-color: var(--neon); background: rgba(79,227,255,.05); }
@@ -211,7 +212,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
         <img src="img/come-on-its-christmas.jpg" alt="Cover of Come On, It's Christmas: a snowy moorland path lit with fairy lights, a trumpet and sleigh bells in the snow, under the neon Semi Automatic guitar logo" width="1000" height="1000">
       </div>
       <div>
-        <span class="eyebrow">New Christmas single · Out 4 December 2026</span>
+        <span class="eyebrow">New Christmas single · Out now</span>
         <h1>Come on, <em>it's Christmas</em></h1>
         <p class="lede">A stomping, sleigh-bell, brass-and-guitar party song about frosty streets, Mad Friday at the bar and counting down the days. Turn it up.</p>
         <p class="countdown" id="countdown" aria-live="polite"><b>4 December</b> release day</p>
@@ -232,12 +233,13 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
 
     <section id="watch">
       <div class="watch">
-        <video id="teaser" controls playsinline preload="metadata" poster="img/teaser-poster.jpg"
-               src="video/come-on-its-christmas-teaser-soon.mp4"></video>
         <div>
-          <h2><small>Watch the teaser</small>Nearly that time of year again</h2>
-          <p>Dig out the Christmas jumper and warm up your singing voice. Here's a first taste of <strong>Come On, It's Christmas</strong>, our new festive single, out on 4 December.</p>
-          <p><a href="https://distrokid.com/hyperfollow/semiautomatic31/come-on-its-christmas" target="_blank" rel="noopener">Pre-save it now</a> and it'll be waiting in your Spotify library on the day. The full music video is on its way.</p>
+          <h2><small>Watch the official video</small>It's that time of year again</h2>
+          <p>Dig out the Christmas jumper and warm up your singing voice. <strong>Come On, It's Christmas</strong> is out now, and here's the full music video: snowy streets, a packed pub, a brass band and Santa over the rooftops.</p>
+          <p><a href="https://open.spotify.com/track/5EHqjEAl4lpS0a8mRBSEaN" target="_blank" rel="noopener">Stream it on Spotify</a> and add it to your Christmas playlist.</p>
+        </div>
+        <div class="yt">
+          <iframe src="https://www.youtube-nocookie.com/embed/tv_Vc0-SaVk?rel=0" title="Come On, It's Christmas official music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -426,8 +428,11 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
         <a data-link="artist" href="https://open.spotify.com/search/Semi%20Automatic" target="_blank" rel="noopener">
           <b>Spotify</b><span>Follow to get new releases in your Release Radar.</span>
         </a>
-        <a data-link="facebook" href="https://www.facebook.com/search/top?q=Semi%20Automatic%20-%20AI%20Band" target="_blank" rel="noopener">
+        <a data-link="facebook" href="https://www.facebook.com/SemiAutomaticBand/" target="_blank" rel="noopener">
           <b>Facebook</b><span>Videos, new songs and behind the scenes.</span>
+        </a>
+        <a data-link="youtube" href="https://www.youtube.com/watch?v=tv_Vc0-SaVk" target="_blank" rel="noopener">
+          <b>YouTube</b><span>Music videos, in full.</span>
         </a>
       </div>
     </section>
@@ -446,13 +451,13 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
    Leave a value as "" to keep the plain link button instead of the player. */
 const SITE = {
   artist:     "1wu9WiCqJCwJJbZkxvlF5M",   // Spotify artist ID
-  christmas:  "",   // Come On, It's Christmas: track ID (once it's out)
+  christmas:  "5EHqjEAl4lpS0a8mRBSEaN",   // Come On, It's Christmas: track ID
   playItLoud: "0RjAkYvOoS9ss3EqnhLK0s",   // Play It Loud: album ID (it's an EP)
   moors:      "5uwHJPDoTEess9MbtwViea",   // The Moors Are Burning: album ID
   live:       "2RNtZfS8dFQA3cQfEHG4SZ",   // Live & Unplugged at Temple Fields: album ID
   firstAlbum: "5gikPyKZV73LwUXoH0VttZ",   // Is This The End Of Music?: album ID
   facebook:   "https://www.facebook.com/SemiAutomaticBand/",   // full URL of your Facebook page
-  youtube:    "",   // full URL of your YouTube channel or video
+  youtube:    "https://www.youtube.com/watch?v=tv_Vc0-SaVk",   // full URL of your YouTube channel or video
   presave:    "https://distrokid.com/hyperfollow/semiautomatic31/come-on-its-christmas"  // DistroKid HyperFollow pre-save page
 };
 /* ------------------------------------------------------- */
@@ -494,9 +499,7 @@ document.querySelectorAll(".art.flip").forEach(b => b.addEventListener("click", 
   // Release: Friday 4 December 2026, midnight UK time (GMT).
   const release = Date.UTC(2026, 11, 4, 0, 0, 0);
   const el = document.getElementById("countdown");
-  // Before release the teaser ends "Out 4 Dec"; from release day it ends "Out now".
   const out = Date.now() >= release;
-  if (out) document.getElementById("teaser").src = "video/come-on-its-christmas-teaser.mp4";
   // Before release the main button pre-saves the single; from release day it plays it.
   const hero = document.getElementById("hero-listen"), card = document.getElementById("card-presave");
   if (!out && SITE.presave) {
