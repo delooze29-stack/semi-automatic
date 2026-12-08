@@ -151,6 +151,12 @@ h3.sub { font: 500 .8rem/1 var(--mono); letter-spacing: .14em; text-transform: u
 .tracks li::marker { font: 400 .8rem var(--mono); color: var(--mist); }
 
 /* follow */
+.news { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; max-width: 48rem; }
+.news li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; padding: .9rem 0; border-bottom: 1px dashed var(--line); }
+.news b { font: 500 .78rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.news span { color: var(--mist); }
+.news strong { color: var(--snow); font-weight: 500; }
+.news-note { color: var(--mist); font-style: italic; margin: 1.5rem 0 0; max-width: 48rem; }
 .follow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .follow a { display: flex; flex-direction: column; gap: .4rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--snow);
   background: rgba(255,255,255,.02); transition: border-color .15s ease, background .15s ease; }
@@ -165,6 +171,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
   .hero-art { max-width: 30rem; }
   .watch video { max-width: 20rem; }
   .releases, .follow { grid-template-columns: minmax(0, 1fr); }
+  .news li { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
   .releases .rel { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; align-items: start; }
   .releases .rel > div { display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
   .top nav { display: none; }
@@ -201,6 +208,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
     <nav aria-label="Sections">
       <a href="#watch">Watch</a>
       <a href="#story">Story</a>
+      <a href="#news">News</a>
       <a href="#music">Music</a>
       <a href="#follow">Follow</a>
     </nav>
@@ -421,6 +429,18 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
       <p class="all-spotify">
         <a class="btn btn-ghost" data-link="artist" href="https://open.spotify.com/artist/1wu9WiCqJCwJJbZkxvlF5M" target="_blank" rel="noopener">See everything on Spotify →</a>
       </p>
+    </section>
+
+    <section id="news">
+      <h2><small>News · December 2026</small>What's coming next</h2>
+      <ul class="news">
+        <li><b>27 December</b><span><strong>Shaking the Floors of Heaven</strong> is out. Fourteen tracks, the biggest Semi Automatic album yet. <a href="https://distrokid.com/hyperfollow/semiautomatic31/shaking-the-floors-of-heaven" target="_blank" rel="noopener">Pre-save it now</a>.</span></li>
+        <li><b>January</b><span>A new single with B-sides: songs that didn't quite make the album, or just didn't fit, but deserve an outing.</span></li>
+        <li><b>In progress</b><span><strong>Is This The End Of Music?</strong> is being redone. The first album is getting a fresh version, going through it song by song. About halfway there.</span></li>
+        <li><b>Written</b><span>The third album: 18 songs already written and waiting.</span></li>
+        <li><b>Maybe</b><span>A slower, acoustic album with a few covers, and to finish it all off, a proper full live album: the best of Semi Automatic.</span></li>
+      </ul>
+      <p class="news-note">The Christmas single didn't quite knock Sir Cliff off the top spot. Maybe next year. Thanks to everyone who's listened so far, it means a lot.</p>
     </section>
 
     <section id="follow">
