@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="Semi Automatic">
-<meta property="og:description" content="New Christmas single: Come On, It's Christmas.">
-<meta property="og:image" content="https://delooze29-stack.github.io/semi-automatic/img/come-on-its-christmas.jpg">
+<meta property="og:description" content="New album out now: Shaking the Floors of Heaven.">
+<meta property="og:image" content="https://delooze29-stack.github.io/semi-automatic/img/shaking-the-floors-of-heaven.jpg">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="1000">
 <meta property="og:url" content="https://delooze29-stack.github.io/semi-automatic/">
@@ -13,12 +13,12 @@
 <link rel="icon" href="img/logo.jpg">
 <title>Semi Automatic</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Semi Automatic: rock and folk songs from lyrics written twenty years ago, brought to life with AI. New Christmas single Come On, It's Christmas.">
+<meta name="description" content="Semi Automatic: rock and folk songs from lyrics written twenty years ago, brought to life with AI. New album Shaking the Floors of Heaven out now.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one night-sky column — neon logo, the Christmas single as hero, then story, releases, links.
+/* Layout: one night-sky column — neon logo, the latest release as hero, then story, releases, links.
    Single dark look on purpose: it is the band's world (cover art = night, neon cyan + fairy-light gold). */
 :root {
   --night: #0b1220;
@@ -47,7 +47,6 @@ body::before {
     radial-gradient(60rem 40rem at 50% -10%, rgba(79,227,255,.10), transparent 60%),
     radial-gradient(50rem 30rem at 50% 110%, rgba(255,200,101,.08), transparent 60%);
 }
-#snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: .7; }
 .wrap {
   position: relative; z-index: 2;
   max-width: 68rem; margin: 0 auto;
@@ -71,7 +70,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 /* hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(1.5rem, 5vw, 4rem); }
 .hero-art { position: relative; }
-.hero-art img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 6px;
+.hero-art img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 6px;
   box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.06), 0 0 60px rgba(255,200,101,.12); }
 .eyebrow { display: inline-flex; align-items: center; gap: .6rem; font: 500 .8rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px var(--gold); animation: twinkle 2.4s ease-in-out infinite; }
@@ -82,8 +81,6 @@ h1 em { font-style: normal; color: var(--gold); }
 .lede { color: var(--mist); max-width: 34rem; margin: 0 0 1.5rem; }
 .meta { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font: 400 .8rem/1.4 var(--mono); color: var(--mist); margin-bottom: 1.75rem; }
 .meta b { color: var(--snow); font-weight: 500; }
-.countdown { margin: 0 0 1rem; font: 700 1.5rem/1.1 var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--mist); }
-.countdown b { font-weight: 900; font-size: 2.4rem; color: var(--gold); text-shadow: 0 0 18px rgba(255,200,101,.45); margin-right: .35rem; font-variant-numeric: tabular-nums; }
 .btns { display: flex; flex-wrap: wrap; gap: .75rem; }
 .btn { display: inline-flex; align-items: center; gap: .55rem; padding: .85rem 1.3rem; border-radius: 999px; text-decoration: none;
   font: 800 1.05rem/1 var(--display); letter-spacing: .08em; text-transform: uppercase; transition: transform .15s ease, box-shadow .15s ease; }
@@ -190,15 +187,12 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
   .art.flip img { transition: none; }
   html { scroll-behavior: auto; }
   .eyebrow::before { animation: none; }
-  #snow { display: none; }
   .btn { transition: none; }
 }
 </style>
 
 </head>
 <body>
-<canvas id="snow" aria-hidden="true"></canvas>
-
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#top" aria-label="Semi Automatic home">
@@ -206,7 +200,6 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
       <span>Semi Automatic</span>
     </a>
     <nav aria-label="Sections">
-      <a href="#watch">Watch</a>
       <a href="#news">News</a>
       <a href="#story">Story</a>
       <a href="#music">Music</a>
@@ -217,52 +210,39 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
   <main id="top">
     <div class="hero">
       <div class="hero-art">
-        <img src="img/come-on-its-christmas.jpg" alt="Cover of Come On, It's Christmas: a snowy moorland path lit with fairy lights, a trumpet and sleigh bells in the snow, under the neon Semi Automatic guitar logo" width="1000" height="1000">
+        <img src="img/shaking-the-floors-of-heaven.jpg" alt="Cover of Shaking the Floors of Heaven: a broken wooden stage floating in the clouds, golden light bursting through its floorboards, a guitar and amp, the gates of heaven behind and a circuit-board sky" width="1000" height="1000">
       </div>
       <div>
-        <span class="eyebrow">New Christmas single · Out now</span>
-        <h1>Come on, <em>it's Christmas</em></h1>
-        <p class="lede">A stomping, sleigh-bell, brass-and-guitar party song about frosty streets, Mad Friday at the bar and counting down the days. Turn it up.</p>
-        <p class="countdown" id="countdown" aria-live="polite"><b>4 December</b> release day</p>
+        <span class="eyebrow">New album · Out now</span>
+        <h1>Shaking the floors <em>of heaven</em></h1>
+        <p class="lede">The second Semi Automatic studio album. Fourteen tracks from the notebook, including Play It Loud, The Moors Are Burning and In Love with the Fields.</p>
         <div class="meta">
-          <span><b>3:45</b> runtime</span>
-          <span><b>143</b> bpm</span>
-          <span>Rock · Christmas</span>
+          <span><b>14</b> tracks</span>
+          <span><b>27 Dec</b> 2026</span>
+          <span>Rock · Folk</span>
         </div>
         <div class="btns">
-          <a class="btn btn-spotify" id="hero-listen" data-link="christmas" href="https://open.spotify.com/search/Semi%20Automatic" target="_blank" rel="noopener">
+          <a class="btn btn-spotify" data-link="album" href="https://open.spotify.com/album/28JI873BXqvv2km27EBskI" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21Zm4.8 15.2a.65.65 0 0 1-.9.22c-2.47-1.5-5.57-1.85-9.23-1.01a.65.65 0 1 1-.29-1.27c4-.92 7.43-.52 10.2 1.17.3.19.4.59.22.89Zm1.28-2.86a.82.82 0 0 1-1.12.27c-2.82-1.74-7.13-2.24-10.47-1.23a.82.82 0 0 1-.47-1.56c3.82-1.16 8.57-.6 11.8 1.4.38.23.5.74.26 1.12Zm.11-2.98C14.8 8.85 9.2 8.66 5.96 9.64a.98.98 0 1 1-.57-1.88c3.72-1.13 9.9-.91 13.8 1.4a.98.98 0 0 1-1 1.7Z"/></svg>
-            <span id="hero-label">Listen on Spotify</span>
+            <span>Listen on Spotify</span>
           </a>
-          <a class="btn btn-ghost" href="#watch">Watch the video</a>
+          <a class="btn btn-ghost" href="#news">What's next</a>
         </div>
       </div>
     </div>
 
-    <section id="watch">
-      <div class="watch">
-        <div>
-          <h2><small>Watch the official video</small>It's that time of year again</h2>
-          <p>Dig out the Christmas jumper and warm up your singing voice. <strong>Come On, It's Christmas</strong> is out now, and here's the full music video: snowy streets, a packed pub, a brass band and Santa over the rooftops.</p>
-          <p><a href="https://open.spotify.com/track/5EHqjEAl4lpS0a8mRBSEaN" target="_blank" rel="noopener">Stream it on Spotify</a> and add it to your Christmas playlist.</p>
-        </div>
-        <div class="yt">
-          <iframe src="https://www.youtube-nocookie.com/embed/tv_Vc0-SaVk?rel=0" title="Come On, It's Christmas official music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-
     <section id="news">
-      <h2><small>News · December 2026</small>What's coming next</h2>
+      <h2><small>News · The plan for 2027</small>What's coming next</h2>
       <ul class="news">
-        <li><b>27 December</b><span><strong>Shaking the Floors of Heaven</strong> is out. Fourteen tracks, and the best Semi Automatic album yet. <a href="https://distrokid.com/hyperfollow/semiautomatic31/shaking-the-floors-of-heaven" target="_blank" rel="noopener">Pre-save it now</a>.</span></li>
-        <li><b>January</b><span>A new single with B-sides: songs that didn't quite make the album, or just didn't fit, but deserve an outing.</span></li>
-        <li><b>In progress</b><span><strong>Is This The End Of Music?</strong> is being redone. The first album is getting a fresh version, going through it song by song. About halfway there.</span></li>
-        <li><b>Written</b><span>The third album: 18 songs already written and waiting.</span></li>
-        <li><b>Working on</b><span>A slower, acoustic album with a few covers. Not decided yet whether it'll be released publicly, or kept as a small run of CDs for friends.</span></li>
-        <li><b>The finale</b><span>A proper full live album: the best of Semi Automatic.</span></li>
+        <li><b>Out now</b><span><strong>Shaking the Floors of Heaven</strong>, the new album. Fourteen tracks and a step up from the first, though there's still work to do. <a data-link="album" href="https://open.spotify.com/album/28JI873BXqvv2km27EBskI" target="_blank" rel="noopener">Listen on Spotify</a>.</span></li>
+        <li><b>End of January</b><span>A double single: <strong>In Love with the Fields</strong> and <strong>All My Life for You</strong>, with six B-sides, three for each. Songs that didn't make the album, or just didn't fit, but deserve an outing.</span></li>
+        <li><b>Coming soon</b><span><strong>Is This The End Of Music?</strong>, redone. Every song on the first album has been re-recorded, and the new version will replace the old one.</span></li>
+        <li><b>March</b><span>The third album. Over 30 songs to choose from, and the one I'm most excited about so far.</span></li>
+        <li><b>Spring</b><span>A full, electric live album: the best Semi Automatic songs, played like a proper gig.</span></li>
+        <li><b>Maybe</b><span>A slower, acoustic album with a few covers. Not decided yet whether it'll go out publicly or stay as a few CDs for friends.</span></li>
+        <li><b>Summer</b><span>One last album to sign off, around the end of June or early July.</span></li>
       </ul>
-      <p class="news-note">The Christmas single didn't quite knock Sir Cliff off the top spot. Maybe next year. Thanks to everyone who's listened so far, it means a lot.</p>
+      <p class="news-note">The Christmas single didn't quite knock Sir Cliff off the top spot. It'll be back next December. Thanks to everyone who's listened so far, it means a lot.</p>
     </section>
 
     <section id="story">
@@ -285,49 +265,17 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
       <h2><small>Music</small>Releases</h2>
       <div class="releases">
         <article class="rel">
-          <div class="art"><img src="img/come-on-its-christmas.jpg" alt="Come On, It's Christmas cover" loading="lazy"></div>
-          <div>
-            <span class="tag">Single · 4 December 2026</span>
-            <h3>Come On, It's Christmas</h3>
-            <p>The Christmas party song. Sleigh bells, brass and a key change.</p>
-            <div class="embed" data-embed="christmas"></div>
-            <a class="more" id="card-presave" href="https://distrokid.com/hyperfollow/semiautomatic31/come-on-its-christmas" target="_blank" rel="noopener">Pre-save on Spotify →</a>
-          </div>
-        </article>
-        <article class="rel">
-          <div class="art"><img src="img/play-it-loud.jpg" alt="Play It Loud cover: an empty chair in a ruined room, light breaking through" loading="lazy"></div>
-          <div>
-            <span class="tag live">Out now · Single + B-sides</span>
-            <h3>Play It Loud</h3>
-            <p>The latest release: the title track plus three B-sides.</p>
-            <details class="tracks">
-              <summary>Tracklist (4)</summary>
-              <ol>
-                <li>Play It Loud</li>
-                <li>Kissed By You</li>
-                <li>Our Random Town</li>
-                <li>Better Man</li>
-              </ol>
-            </details>
-            <div class="embed" data-embed="playItLoud"></div>
-            <figure class="mv">
-              <video controls playsinline preload="none" poster="img/play-it-loud-poster.jpg" src="video/play-it-loud.mp4"></video>
-              <figcaption>Watch the Play It Loud music video</figcaption>
-            </figure>
-            <a class="more" data-link="playItLoud" href="https://open.spotify.com/search/Semi%20Automatic%20Play%20It%20Loud" target="_blank" rel="noopener">Play on Spotify →</a>
-          </div>
-        </article>
-        <article class="rel">
           <button class="art flip" type="button" aria-label="Show the back cover with the tracklist" aria-pressed="false">
             <img class="front" src="img/shaking-the-floors-of-heaven.jpg" alt="Shaking the Floors of Heaven cover: a broken wooden stage floating in the clouds, golden light bursting through its floorboards, a guitar and amp, the gates of heaven behind and a circuit-board sky" loading="lazy">
             <img class="back" src="img/shaking-the-floors-of-heaven-back.jpg" alt="Back cover with the 14-track tracklist" loading="lazy">
             <span class="flip-hint">Tap to flip</span>
           </button>
           <div>
-            <span class="tag">Album · Out 27 December 2026</span>
+            <span class="tag live">Out now · New album</span>
             <h3>Shaking the Floors of Heaven</h3>
             <p>Fourteen tracks from the notebook, including Play It Loud and The Moors are Burning.</p>
-            <a class="more" href="https://distrokid.com/hyperfollow/semiautomatic31/shaking-the-floors-of-heaven" target="_blank" rel="noopener">Pre-save the album →</a>
+            <div class="embed" data-embed="album"></div>
+            <a class="more" data-link="album" href="https://open.spotify.com/album/28JI873BXqvv2km27EBskI" target="_blank" rel="noopener">Play on Spotify →</a>
             <details class="tracks">
               <summary>Tracklist (14)</summary>
               <ol>
@@ -347,6 +295,43 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
               <li>Our Bench</li>
               </ol>
             </details>
+          </div>
+        </article>
+        <article class="rel">
+          <div class="art"><img src="img/play-it-loud.jpg" alt="Play It Loud cover: an empty chair in a ruined room, light breaking through" loading="lazy"></div>
+          <div>
+            <span class="tag live">Single + B-sides</span>
+            <h3>Play It Loud</h3>
+            <p>The title track plus three B-sides.</p>
+            <details class="tracks">
+              <summary>Tracklist (4)</summary>
+              <ol>
+                <li>Play It Loud</li>
+                <li>Kissed By You</li>
+                <li>Our Random Town</li>
+                <li>Better Man</li>
+              </ol>
+            </details>
+            <div class="embed" data-embed="playItLoud"></div>
+            <figure class="mv">
+              <video controls playsinline preload="none" poster="img/play-it-loud-poster.jpg" src="video/play-it-loud.mp4"></video>
+              <figcaption>Watch the Play It Loud music video</figcaption>
+            </figure>
+            <a class="more" data-link="playItLoud" href="https://open.spotify.com/search/Semi%20Automatic%20Play%20It%20Loud" target="_blank" rel="noopener">Play on Spotify →</a>
+          </div>
+        </article>
+        <article class="rel">
+          <div class="art"><img src="img/come-on-its-christmas.jpg" alt="Come On, It's Christmas cover" loading="lazy"></div>
+          <div>
+            <span class="tag live">Christmas single · 2026</span>
+            <h3>Come On, It's Christmas</h3>
+            <p>The Christmas party song. Sleigh bells, brass and a key change. Save it for next December.</p>
+            <div class="embed" data-embed="christmas"></div>
+            <figure class="mv">
+              <iframe src="https://www.youtube-nocookie.com/embed/tv_Vc0-SaVk?rel=0" title="Come On, It's Christmas music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <figcaption>Watch the Come On, It's Christmas music video</figcaption>
+            </figure>
+            <a class="more" data-link="christmas" href="https://open.spotify.com/track/5EHqjEAl4lpS0a8mRBSEaN" target="_blank" rel="noopener">Play on Spotify →</a>
           </div>
         </article>
       </div>
@@ -473,14 +458,14 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: f
    Leave a value as "" to keep the plain link button instead of the player. */
 const SITE = {
   artist:     "1wu9WiCqJCwJJbZkxvlF5M",   // Spotify artist ID
+  album:      "28JI873BXqvv2km27EBskI",   // Shaking the Floors of Heaven: album ID
   christmas:  "5EHqjEAl4lpS0a8mRBSEaN",   // Come On, It's Christmas: track ID
   playItLoud: "0RjAkYvOoS9ss3EqnhLK0s",   // Play It Loud: album ID (it's an EP)
   moors:      "5uwHJPDoTEess9MbtwViea",   // The Moors Are Burning: album ID
   live:       "2RNtZfS8dFQA3cQfEHG4SZ",   // Live & Unplugged at Temple Fields: album ID
   firstAlbum: "5gikPyKZV73LwUXoH0VttZ",   // Is This The End Of Music?: album ID
   facebook:   "https://www.facebook.com/SemiAutomaticBand/",   // full URL of your Facebook page
-  youtube:    "https://www.youtube.com/watch?v=tv_Vc0-SaVk",   // full URL of your YouTube channel or video
-  presave:    "https://distrokid.com/hyperfollow/semiautomatic31/come-on-its-christmas"  // DistroKid HyperFollow pre-save page
+  youtube:    "https://www.youtube.com/watch?v=tv_Vc0-SaVk"   // full URL of your YouTube channel or video
 };
 /* ------------------------------------------------------- */
 
@@ -488,6 +473,7 @@ const SITE = {
   const sp = (type, id) => "https://open.spotify.com/" + type + "/" + id;
   const links = {
     artist: SITE.artist && sp("artist", SITE.artist),
+    album: SITE.album && sp("album", SITE.album),
     christmas: SITE.christmas && sp("track", SITE.christmas),
     playItLoud: SITE.playItLoud && sp("album", SITE.playItLoud),
     moors: SITE.moors && sp("album", SITE.moors),
@@ -496,11 +482,11 @@ const SITE = {
     facebook: SITE.facebook, youtube: SITE.youtube
   };
   document.querySelectorAll("[data-link]").forEach(a => {
-    const u = links[a.dataset.link] || (a.dataset.link === "christmas" && links.artist);
+    const u = links[a.dataset.link];
     if (u) a.href = u;
   });
   // Spotify players only on the real website (they can't load inside a preview).
-  const embeds = { christmas: SITE.christmas && ["track", SITE.christmas, 152], playItLoud: SITE.playItLoud && ["album", SITE.playItLoud, 152],
+  const embeds = { album: SITE.album && ["album", SITE.album, 352], christmas: SITE.christmas && ["track", SITE.christmas, 152], playItLoud: SITE.playItLoud && ["album", SITE.playItLoud, 152],
     moors: SITE.moors && ["album", SITE.moors, 152], live: SITE.live && ["album", SITE.live, 152], firstAlbum: SITE.firstAlbum && ["album", SITE.firstAlbum, 152], artist: SITE.artist && ["artist", SITE.artist, 452] };
   document.querySelectorAll("[data-embed]").forEach(el => {
     const e = embeds[el.dataset.embed]; if (!e) return;
@@ -517,51 +503,7 @@ document.querySelectorAll(".art.flip").forEach(b => b.addEventListener("click", 
   b.setAttribute("aria-pressed", on); b.querySelector(".flip-hint").textContent = on ? "Tap for front" : "Tap to flip";
 }));
 
-(function () {
-  // Release: Friday 4 December 2026, midnight UK time (GMT).
-  const release = Date.UTC(2026, 11, 4, 0, 0, 0);
-  const el = document.getElementById("countdown");
-  const out = Date.now() >= release;
-  // Before release the main button pre-saves the single; from release day it plays it.
-  const hero = document.getElementById("hero-listen"), card = document.getElementById("card-presave");
-  if (!out && SITE.presave) {
-    hero.href = SITE.presave;
-    document.getElementById("hero-label").textContent = "Pre-save on Spotify";
-  } else if (card) {
-    card.textContent = "Play on Spotify →";
-    card.href = (SITE.christmas && "https://open.spotify.com/track/" + SITE.christmas) || "https://open.spotify.com/artist/" + SITE.artist;
-  }
-  function show() {
-    const ms = release - Date.now();
-    if (ms <= 0) { el.innerHTML = "<b>Out now</b> on Spotify"; return; }
-    const days = Math.floor(ms / 86400000), hrs = Math.floor(ms / 3600000) % 24;
-    el.innerHTML = days >= 1
-      ? "<b>" + days + "</b> " + (days === 1 ? "day" : "days") + " " + (hrs ? hrs + (hrs === 1 ? " hour " : " hours ") : "") + "to go"
-      : "<b>" + Math.max(1, Math.ceil(ms / 3600000)) + "</b> hours to go";
-  }
-  show(); setInterval(show, 60000);
-})();
 
-(function () {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const c = document.getElementById("snow"), x = c.getContext("2d");
-  let w, h, flakes = [];
-  function size() {
-    const d = Math.min(devicePixelRatio || 1, 2);
-    w = innerWidth; h = innerHeight; c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0);
-    const n = Math.round(Math.min(140, w * h / 12000));
-    flakes = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 2.2 + .6, v: Math.random() * .6 + .25, p: Math.random() * 6.3 }));
-  }
-  size(); addEventListener("resize", size);
-  (function tick(t) {
-    x.clearRect(0, 0, w, h); x.fillStyle = "rgba(238,243,251,.85)";
-    for (const f of flakes) {
-      f.y += f.v; if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
-      x.beginPath(); x.arc(f.x + Math.sin(t / 1600 + f.p) * 12, f.y, f.r, 0, 6.283); x.fill();
-    }
-    requestAnimationFrame(tick);
-  })(0);
-})();
 </script>
 
 </body>
